@@ -120,6 +120,7 @@ function createHighway() {
         state.kind = STRUCK_LAMP;
         state.struck = lamp;
         state.wake = 1;
+        state.flash = 1;
         return;
       }
       if (spot.y < HORIZON) {
@@ -132,6 +133,7 @@ function createHighway() {
         state.struck = darkSignNear(
           clamp(Math.floor(spot.x / (VIEW_W / SIGN_CELLS)), 0, SIGN_CELLS - 1));
         state.wake = 1;
+        state.flash = 1;
         return;
       }
       state.kind = STRUCK_NOTHING;
