@@ -423,7 +423,8 @@ so the road under an arm stays road; above the horizon belongs to the signs; and
 road, where a strike puts the brake lamps on and floods the tarmac behind the car with red. A
 strike in the sky takes the column it was aimed at and then steps out to the nearest housing in it
 that is dark, because striking a tube that is already running can only interrupt it, and what the
-hint beside the stage promises is a sign coming on. The
+hint beside the stage promises is a sign coming on. A strike on a mast or a sign
+puts the brake lamps on too, so the car answers wherever the strike lands. The
 button and the automatic replay run the lamp line from the horizon towards the eye, one pair at a
 time, and the ripple is stretched to whatever length the spacing knob has made the line so that it
 always reaches the near end before the transient that started it has run out.
