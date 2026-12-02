@@ -5,12 +5,9 @@
 // measured against: the ladder of ground bands, and the handful of world
 // constants that are only allowed to change on a loop boundary.
 //
-// Six stages share this file: two assemblies of the same road — one seen
-// square from the side, one seen down its length — and the four solos that
-// take one part of the elevation out and put it on its own. They share the
-// modules but not the knobs, so the guard in useParams() is load-bearing — a
-// stage that draws a cone without offering a cone-spread knob would otherwise
-// read undefined, arrive at NaN, and go silently black rather than saying so.
+// The guard in useParams() is load-bearing — a stage that draws a cone
+// without offering a cone-spread knob would otherwise read undefined, arrive
+// at NaN, and go silently black rather than saying so.
 
 // The knob values. The same object the control panel writes into, so a knob
 // moved on screen is read on the next step without anything being copied.

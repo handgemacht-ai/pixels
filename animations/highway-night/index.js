@@ -360,7 +360,7 @@ export default defineAnimation({
     { path: "state.js", sub: "the stage and the world constants",
       meta: "knob values, the horizon, and what may only change on a loop boundary" },
     { path: "world.js", sub: "the transients and the strike kinds",
-      meta: "shared with the elevation · the lattice half of it belongs to the side view" },
+      meta: "the scroll clock, the lattice and the strike kinds" },
     { path: "palette.js", sub: "forty colours and thirteen ramps",
       meta: "the GIF's colour table, and what every material brightens along" },
     { path: "maths.js", sub: "hash, value noise, ordered dither",
@@ -373,7 +373,7 @@ export default defineAnimation({
       meta: "the tall group stands left of the vanishing point, and the right of it stays low" },
     { path: "backdrop.js", sub: "sky, stars, the pollution band and the city",
       meta: "drawn once per stage size, behind every frame" },
-    { path: "render/buffers.js", sub: "the buffers all six stages share",
+    { path: "render/buffers.js", sub: "the buffers the drawing path is built on",
       meta: "material buffer, light field, resolve — and the backend built on them" },
     { path: "render/deep.js", sub: "the drawing path",
       meta: "material pass, light pass, resolve — and depth sorted rather than assumed" },
@@ -382,8 +382,7 @@ export default defineAnimation({
       meta: "Equalhuman · CC0 1.0 · 1600 x 1060, downscaled",
       alt: "Long-exposure photograph of a night expressway below a lit skyline",
       caption: "The Ayalon corridor in Tel Aviv, photographed on a long exposure. " +
-        "The elevation reads it as a stack of bands; this stage reads it as a " +
-        "projection, and takes three numbers from it — where the vanishing point " +
+        "This stage reads it as a projection, and takes three numbers from it — where the vanishing point " +
         "sits in the frame, how far down the frame the horizon falls, and how many " +
         "lamp spacings resolve before the line closes into a smear. Read only; no " +
         "pixel of it is drawn on the stage. Equalhuman, CC0 1.0 — " +
