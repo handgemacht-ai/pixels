@@ -89,7 +89,19 @@ window.addEventListener("popstate", function () {
   swap(pickAnimation(new URLSearchParams(window.location.search).get("animation")).id, false);
 });
 
-mount(pickAnimation(new URLSearchParams(window.location.search).get("animation")))
+var asked = new URLSearchParams(window.location.search).get("animation");
+var first = pickAnimation(asked);
+if (asked !== null && asked !== first.id) {
+  window.history.replaceState(
+    { animation: first.id },
+    "",
+    first === ANIMATIONS[0]
+      ? window.location.pathname
+      : window.location.pathname + "?animation=" + encodeURIComponent(first.id)
+  );
+}
+
+mount(first)
   .catch(function (err) {
     fail("The animation could not start: " + (err && err.message ? err.message : err));
   });
