@@ -3,15 +3,10 @@
 // The two buffers a frame is built in, the four words every stage here writes
 // into them with, and the pass that turns the pair into colour.
 //
-// Six stages share this file. They do not share a drawing order — the two
-// assemblies paint a whole road and four kinds of light, and a solo paints one
-// thing and takes everything else away — but they all build a frame the same
-// way: a material buffer saying what each pixel is made of, a light field
-// saying how much light landed on it, and one sweep that reads both. Splitting
-// that vocabulary out of the assembled paths is what lets a solo be one file
-// rather than a copy of one, and what lets a shot down the road reuse the
-// resolve that was written for a shot from the side.
-//
+// A frame is built in a material buffer saying what each pixel is made of, a
+// light field saying how much light landed on it, and one sweep that reads
+// both.
+
 // Nothing in here reads a knob. The resolve is handed the two numbers it used
 // to fetch out of P, because the stage that owns the knobs is the stage that
 // knows what they are called: the still one has no lamp warmth to offer and
